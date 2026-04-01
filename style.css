@@ -1,0 +1,34 @@
+p {
+    color: #777;
+}
+
+.card {
+    width: 300px;
+    height: fit-content;
+    min-height: 300px;
+    background-color: #EEE;
+    overflow-wrap: break-word;
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    width: 100vw;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px;
+}
+
+.notShown {
+    display: none;
+}
+
+.buttonContainer {
+    display: flex;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+input, h3 {
+    margin-left: 20px;
+}
